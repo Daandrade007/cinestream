@@ -4,7 +4,7 @@ import "../styles/home.css";
 import MovieCard from "../components/movieCard";
 import { getPopularMovies, searchMovies  } from "../services/api";
 
-const IMG_PATH = "https://image.tmdb.org/t/p/w500";
+//const IMG_PATH = "https://image.tmdb.org/t/p/w500";
 
 const Home = () => {
   const [movies, setMovies] = useState([]);
