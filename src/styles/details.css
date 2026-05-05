@@ -1,0 +1,52 @@
+.details-container {
+  padding: 2rem 4%;
+}
+
+/* BOTÓN VOLVER*/
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 50px;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  backdrop-filter: blur(8px);
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+}
+
+.details-content {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.details-content img {
+  max-width: 400px;
+  border-radius: 20px;
+}
+
+.text-content {
+  flex: 1;
+}
+
+.text-content h1 {
+  font-size: 3rem;
+}
+
+.overview {
+  font-size: 1.2rem;
+  color: #d1d1d1;
+}
+
+.trailer-btn {
+  background: var(--primary-color);
+  padding: 15px 30px;
+  border-radius: 50px;
+  color: white;
+  text-decoration: none;
+}
